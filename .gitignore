@@ -1,0 +1,80 @@
+# Ignore everything, then allow only source code and documentation.
+# Anything new (photos, audio, models, logs) stays out unless it is allowed here on purpose.
+*
+!.gitignore
+!README.md
+!requirements.txt
+!photos/
+!photos/*.py
+!face/
+!face/*.py
+!voice/
+!voice/*.py
+
+# Secrets
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credential*
+*token*
+*api_key*
+*API_KEY*
+id_rsa*
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+*-env/
+build/
+dist/
+*.egg-info/
+
+# Personal media
+*.jpg
+*.jpeg
+*.png
+*.heic
+*.webp
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.opus
+
+# Models, data and large binaries
+*.pth
+*.pt
+*.bin
+*.onnx
+*.safetensors
+*.index
+*.pkl
+*.npy
+*.zip
+*.7z
+*.exe
+*.dll
+
+# Logs, reports and editor files
+*.log
+log*.txt
+*.csv
+*.xlsx
+*.json
+.vscode/
+.idea/
+.claude/
+Thumbs.db
+desktop.ini
+.DS_Store

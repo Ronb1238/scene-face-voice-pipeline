@@ -1,0 +1,23 @@
+# Packages used by the scripts in this repository.
+# FaceFusion, Seed-VC and pyannote need different versions, so do not install everything into one environment.
+# FaceFusion and Seed-VC come with their own requirements files.
+
+# photos/, face/pick_video_faces.py, face/recrop_tight.py, voice/mouth_speaker.py
+insightface
+onnxruntime
+opencv-python
+numpy
+Pillow
+
+# photos/2_tag_faces.py, voice/score_clarity.py
+torch
+transformers
+librosa
+
+# voice/isolate_voice.py, voice/score_likeness.py
+pyannote.audio
+soundfile
+torchaudio
+
+# face/ff_actor.py, voice/find_speaker.py
+scipy
