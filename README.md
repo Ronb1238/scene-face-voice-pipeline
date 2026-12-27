@@ -74,7 +74,7 @@ Likeness is a similarity score from a recognition model, where 1.0 is identical.
 - **Checks:** CLIP for photo tags, a Hebrew Whisper model for clarity
 - **Hardware used:** NVIDIA RTX 3070 (8 GB), 32 GB memory, Windows 10
 
-I directed the project, chose the methods, tested the results and made the decisions. Much of the code was written with Claude Code, an AI coding assistant. The AI models themselves are existing open source projects by other people.
+I designed the pipeline, chose the methods, tested every result and made the decisions, and built the code with the help of an AI coding assistant. The face and voice models themselves are existing open source projects by other people.
 
 ## How to run it
 
