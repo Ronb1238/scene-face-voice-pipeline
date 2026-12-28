@@ -78,3 +78,8 @@ log*.txt
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# The public demo, allowed on purpose
+!demo/
+!demo/demo.mp4
+!demo/preview.webp

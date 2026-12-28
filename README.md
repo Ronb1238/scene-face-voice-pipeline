@@ -1,8 +1,12 @@
 # Scene Face and Voice Pipeline
 
-A set of Python tools that place one person's face, and optionally their voice, onto a chosen actor in existing film scenes. Everything runs on one home computer with an 8 GB graphics card, and nothing is uploaded.
+[![Side by side demo: the original scene on the left, the result on the right](demo/preview.webp)](demo/demo.mp4)
 
-I built it to make a private birthday film for a family member. The finished film is 18 minutes 50 seconds long and has 11 scenes. This repository contains the code only. The film, photos, recordings and trained models are private and are not included.
+**[Watch the demo with sound (32 seconds)](demo/demo.mp4)**. The original film is on the left and the result is on the right. The last scene is in Hebrew and plays twice: first with the new voice, then with the original voice. The faces and voice on the right are AI generated.
+
+A set of Python tools that place one person's face, and optionally their voice, onto a chosen actor in existing film scenes. Everything runs on one home computer with an 8 GB graphics card, and no online AI service is used.
+
+I built it to make a private birthday film for a family member. The finished film is 18 minutes 50 seconds long and has 11 scenes. This repository contains the code and the short demo above. The full film, photos, recordings and trained models are private and are not included.
 
 ## The problem
 
@@ -135,4 +139,4 @@ Each script explains its own options at the top of the file.
 
 ## Responsible use
 
-Use these tools only with the permission of the person whose face or voice is used, and do not present the result as real. FaceFusion, Seed-VC and the models have their own licences, which you need to follow.
+Use these tools only with the permission of the person whose face or voice is used, and do not present the result as real. The film clips in the demo belong to their owners and are shown only to demonstrate the technique. FaceFusion, Seed-VC and the models have their own licences, which you need to follow.
