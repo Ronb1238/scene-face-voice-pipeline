@@ -1,8 +1,8 @@
 # Scene Face and Voice Pipeline
 
-[![Side by side demo: the original scene on the left, the result on the right](demo/preview.webp)](demo/demo.mp4)
+https://github.com/user-attachments/assets/e01d7fb6-bf09-4237-af41-b247e6f44429
 
-**[Watch the demo with sound (32 seconds)](demo/demo.mp4)**. The original film is on the left and the result is on the right. The last scene is in Hebrew and plays twice: first with the new voice, then with the original voice. The faces and voice on the right are AI generated.
+**Demo with sound (32 seconds).** The original film is on the left and the result is on the right. The last scene is in Hebrew and plays twice: first with the new voice, then with the original voice. The faces and voice on the right are AI generated.
 
 A set of Python tools that place one person's face, and optionally their voice, onto a chosen actor in existing film scenes. Everything runs on one home computer with an 8 GB graphics card, and no online AI service is used.
 
